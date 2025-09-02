@@ -1,0 +1,14 @@
+C:\Users\DANIELMCCARTY\source\repos\list_mccarty_daniel\list_mccarty_daniel\bin\Debug\net7.0\list_mccarty_daniel.exe
+C:\Users\DANIELMCCARTY\source\repos\list_mccarty_daniel\list_mccarty_daniel\bin\Debug\net7.0\list_mccarty_daniel.deps.json
+C:\Users\DANIELMCCARTY\source\repos\list_mccarty_daniel\list_mccarty_daniel\bin\Debug\net7.0\list_mccarty_daniel.runtimeconfig.json
+C:\Users\DANIELMCCARTY\source\repos\list_mccarty_daniel\list_mccarty_daniel\bin\Debug\net7.0\list_mccarty_daniel.dll
+C:\Users\DANIELMCCARTY\source\repos\list_mccarty_daniel\list_mccarty_daniel\bin\Debug\net7.0\list_mccarty_daniel.pdb
+C:\Users\DANIELMCCARTY\source\repos\list_mccarty_daniel\list_mccarty_daniel\obj\Debug\net7.0\list_mccarty_daniel.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DANIELMCCARTY\source\repos\list_mccarty_daniel\list_mccarty_daniel\obj\Debug\net7.0\list_mccarty_daniel.AssemblyInfoInputs.cache
+C:\Users\DANIELMCCARTY\source\repos\list_mccarty_daniel\list_mccarty_daniel\obj\Debug\net7.0\list_mccarty_daniel.AssemblyInfo.cs
+C:\Users\DANIELMCCARTY\source\repos\list_mccarty_daniel\list_mccarty_daniel\obj\Debug\net7.0\list_mccarty_daniel.csproj.CoreCompileInputs.cache
+C:\Users\DANIELMCCARTY\source\repos\list_mccarty_daniel\list_mccarty_daniel\obj\Debug\net7.0\list_mccarty_daniel.dll
+C:\Users\DANIELMCCARTY\source\repos\list_mccarty_daniel\list_mccarty_daniel\obj\Debug\net7.0\refint\list_mccarty_daniel.dll
+C:\Users\DANIELMCCARTY\source\repos\list_mccarty_daniel\list_mccarty_daniel\obj\Debug\net7.0\list_mccarty_daniel.pdb
+C:\Users\DANIELMCCARTY\source\repos\list_mccarty_daniel\list_mccarty_daniel\obj\Debug\net7.0\list_mccarty_daniel.genruntimeconfig.cache
+C:\Users\DANIELMCCARTY\source\repos\list_mccarty_daniel\list_mccarty_daniel\obj\Debug\net7.0\ref\list_mccarty_daniel.dll
